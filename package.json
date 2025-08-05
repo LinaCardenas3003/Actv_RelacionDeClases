@@ -1,0 +1,11 @@
+{
+  "name": "banco",
+  "version": "1.0.0",
+  "description": "Sistema bancario basico en Node.js",
+  "main": "banco.js",
+  "scripts": {
+    "start": "node banco.js"
+  },
+  "author": "LinaCardenas3003",
+  "license": "ISC"
+} 
